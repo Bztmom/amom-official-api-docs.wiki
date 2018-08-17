@@ -18,5 +18,3 @@
 
 API 管理流程请参照平台介绍信息。如有疑问请及时与平台联系。</pre>
 
-## API Reference
-* [REST API] (https://github.com/Bztmom/amom-official-api-docs/wiki#api-%E7%94%B3%E8%AF%B7)
