@@ -17,3 +17,6 @@
 <pre>申请API请登陆 Amom 平台官网 - 个人中心 - API管理 页面进行申请。
 
 API 管理流程请参照平台介绍信息。如有疑问请及时与平台联系。</pre>
+
+## API Reference
+* [REST API] (https://github.com/Bztmom/amom-official-api-docs/wiki#api-%E7%94%B3%E8%AF%B7)
