@@ -1,13 +1,7 @@
 ## AMOM-API 
 
 支持所有Amom平台的交易对
-
-### 请求地址
-<table>
-<tr><th>访问地址</th><th>协议</th><th>适用功能</th></tr>
-<tr><td>https://api.amom.com/api/open..</td><td>https</td><td>行情</td></tr>
-<tr><td>https://api.amom.com/api/spot..</td><td>https</td><td>交易</td></tr>
-</table>
+api域名： api.a.mom
 
 ## API 简介
 
