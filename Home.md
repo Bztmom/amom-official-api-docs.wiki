@@ -25,8 +25,6 @@ API 管理流程请参照平台介绍信息。如有疑问请及时与平台联�
 
 REST API
 
-* [HOME](https://github.com/Bztmom/amom-official-api-docs/wiki)
-
 * [创建请求](https://github.com/Bztmom/amom-official-api-docs/wiki#api-%E7%94%B3%E8%AF%B7)
 
 * [聚合行情](https://github.com/Bztmom/bztCra/wiki/%E8%AF%B7%E6%B1%82%E8%AF%B4%E6%98%8E#%E8%8E%B7%E5%8F%96%E8%81%9A%E5%90%88%E8%A1%8C%E6%83%85%E5%88%97%E8%A1%A8)
