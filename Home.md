@@ -1,7 +1,7 @@
 ## AMOM-API 
 
 支持所有Amom平台的交易对
-api域名： api.a.mom
+<pre>api域名： api.a.mom</pre>
 
 ## API 简介
 
